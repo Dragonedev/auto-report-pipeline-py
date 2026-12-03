@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+output/
+*.xlsx
+*.pdf
+EOF
